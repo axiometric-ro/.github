@@ -1,6 +1,7 @@
 name: Raportare eroare
 description: O funcționalitate nu merge cum trebuie.
 labels: ["bug"]
+projects: ["axiometric-ro/1"]
 body:
   - type: textarea
     id: descriere

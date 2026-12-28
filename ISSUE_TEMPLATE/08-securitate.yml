@@ -1,0 +1,38 @@
+name: Îmbunătățire securitate
+description: O îmbunătățire de securitate. Nu scrie parole, chei sau detalii care pot fi folosite într-un atac.
+projects: ["axiometric-ro/1"]
+body:
+  - type: textarea
+    id: risc
+    attributes:
+      label: "Ce risc reduce"
+    validations:
+      required: true
+  - type: textarea
+    id: masura
+    attributes:
+      label: "Măsura propusă"
+    validations:
+      required: true
+  - type: textarea
+    id: efect
+    attributes:
+      label: "Ce s-ar putea opri din funcționat"
+  - type: textarea
+    id: revenire
+    attributes:
+      label: "Cum se revine"
+  - type: textarea
+    id: criterii
+    attributes:
+      label: "Criterii de finalizare"
+      placeholder: "- [ ] ..."
+    validations:
+      required: true
+  - type: dropdown
+    id: prioritate
+    attributes:
+      label: Prioritate
+      options: ["P0 — Critic", "P1 — Ridicat", "P2 — Mediu", "P3 — Redus"]
+    validations:
+      required: true

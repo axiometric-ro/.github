@@ -1,0 +1,31 @@
+name: Testare software
+description: Testarea unei versiuni sau a unei funcționalități.
+projects: ["axiometric-ro/1"]
+body:
+  - type: textarea
+    id: versiune
+    attributes:
+      label: "Ce se testează și ce versiune"
+    validations:
+      required: true
+  - type: textarea
+    id: mediu
+    attributes:
+      label: "Unde se testează (staging, telefon, browser)"
+  - type: textarea
+    id: pasi
+    attributes:
+      label: "Pași și rezultatul așteptat"
+    validations:
+      required: true
+  - type: textarea
+    id: rezultat
+    attributes:
+      label: "Rezultat"
+  - type: dropdown
+    id: prioritate
+    attributes:
+      label: Prioritate
+      options: ["P0 — Critic", "P1 — Ridicat", "P2 — Mediu", "P3 — Redus"]
+    validations:
+      required: true

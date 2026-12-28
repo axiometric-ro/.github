@@ -1,0 +1,42 @@
+name: Dezvoltare automatizare
+description: O activitate repetitivă care poate fi automatizată.
+projects: ["axiometric-ro/1"]
+body:
+  - type: textarea
+    id: activitate
+    attributes:
+      label: "Ce activitate se automatizează și cât de des se face"
+    validations:
+      required: true
+  - type: textarea
+    id: date
+    attributes:
+      label: "Ce date și servicii folosește (fără chei sau parole)"
+  - type: textarea
+    id: aprobare
+    attributes:
+      label: "Ce pași cer aprobarea proprietarului"
+    validations:
+      required: true
+  - type: textarea
+    id: eroare
+    attributes:
+      label: "Ce se întâmplă dacă apare o eroare"
+  - type: textarea
+    id: cost
+    attributes:
+      label: "Costuri posibile"
+  - type: textarea
+    id: criterii
+    attributes:
+      label: "Criterii de finalizare"
+      placeholder: "- [ ] ..."
+    validations:
+      required: true
+  - type: dropdown
+    id: prioritate
+    attributes:
+      label: Prioritate
+      options: ["P0 — Critic", "P1 — Ridicat", "P2 — Mediu", "P3 — Redus"]
+    validations:
+      required: true

@@ -1,0 +1,38 @@
+name: Creștere vânzări
+description: O idee pentru mai multe comenzi, cereri sau clienți.
+projects: ["axiometric-ro/1"]
+body:
+  - type: textarea
+    id: idee
+    attributes:
+      label: "Ideea"
+    validations:
+      required: true
+  - type: textarea
+    id: public
+    attributes:
+      label: "Pentru ce clienți"
+  - type: textarea
+    id: masurare
+    attributes:
+      label: "Cum se măsoară rezultatul"
+    validations:
+      required: true
+  - type: textarea
+    id: cost
+    attributes:
+      label: "Costuri posibile"
+  - type: textarea
+    id: criterii
+    attributes:
+      label: "Criterii de finalizare"
+      placeholder: "- [ ] ..."
+    validations:
+      required: true
+  - type: dropdown
+    id: prioritate
+    attributes:
+      label: Prioritate
+      options: ["P0 — Critic", "P1 — Ridicat", "P2 — Mediu", "P3 — Redus"]
+    validations:
+      required: true

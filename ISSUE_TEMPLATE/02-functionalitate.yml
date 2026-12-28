@@ -1,6 +1,7 @@
 name: Solicitare funcționalitate
 description: O funcționalitate nouă sau o îmbunătățire.
 labels: ["enhancement"]
+projects: ["axiometric-ro/1"]
 body:
   - type: textarea
     id: problema

@@ -1,0 +1,38 @@
+name: Optimizare SEO
+description: Vizibilitatea în Google și în alte motoare de căutare.
+projects: ["axiometric-ro/1"]
+body:
+  - type: textarea
+    id: pagina
+    attributes:
+      label: "Pagina sau paginile vizate"
+    validations:
+      required: true
+  - type: textarea
+    id: problema
+    attributes:
+      label: "Problema sau oportunitatea"
+    validations:
+      required: true
+  - type: textarea
+    id: sursa
+    attributes:
+      label: "Date și sursa lor (fără estimări inventate)"
+  - type: textarea
+    id: url
+    attributes:
+      label: "Se schimbă adrese? Dacă da, ce redirecționări sunt necesare"
+  - type: textarea
+    id: criterii
+    attributes:
+      label: "Criterii de finalizare"
+      placeholder: "- [ ] ..."
+    validations:
+      required: true
+  - type: dropdown
+    id: prioritate
+    attributes:
+      label: Prioritate
+      options: ["P0 — Critic", "P1 — Ridicat", "P2 — Mediu", "P3 — Redus"]
+    validations:
+      required: true

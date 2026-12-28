@@ -1,0 +1,32 @@
+name: Optimizare proces
+description: Un proces de lucru care poate fi mai simplu sau mai rapid.
+projects: ["axiometric-ro/1"]
+body:
+  - type: textarea
+    id: acum
+    attributes:
+      label: "Cum se lucrează acum"
+    validations:
+      required: true
+  - type: textarea
+    id: propunere
+    attributes:
+      label: "Cum ar trebui să funcționeze"
+  - type: textarea
+    id: impact
+    attributes:
+      label: "Impact asupra afacerii (vânzări, timp economisit, clienți)"
+  - type: textarea
+    id: criterii
+    attributes:
+      label: "Criterii de finalizare"
+      placeholder: "- [ ] ..."
+    validations:
+      required: true
+  - type: dropdown
+    id: prioritate
+    attributes:
+      label: Prioritate
+      options: ["P0 — Critic", "P1 — Ridicat", "P2 — Mediu", "P3 — Redus"]
+    validations:
+      required: true

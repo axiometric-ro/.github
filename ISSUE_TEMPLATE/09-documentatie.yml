@@ -1,0 +1,30 @@
+name: Actualizare documentație
+description: Documentație lipsă, greșită sau depășită.
+projects: ["axiometric-ro/1"]
+body:
+  - type: textarea
+    id: unde
+    attributes:
+      label: "Fișierul sau subiectul"
+    validations:
+      required: true
+  - type: textarea
+    id: ce
+    attributes:
+      label: "Ce trebuie schimbat"
+    validations:
+      required: true
+  - type: textarea
+    id: criterii
+    attributes:
+      label: "Criterii de finalizare"
+      placeholder: "- [ ] ..."
+    validations:
+      required: true
+  - type: dropdown
+    id: prioritate
+    attributes:
+      label: Prioritate
+      options: ["P0 — Critic", "P1 — Ridicat", "P2 — Mediu", "P3 — Redus"]
+    validations:
+      required: true

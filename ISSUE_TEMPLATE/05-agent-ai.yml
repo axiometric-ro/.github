@@ -1,0 +1,43 @@
+name: Dezvoltare agent AI
+description: Un agent AI nou sau o modificare la unul existent.
+projects: ["axiometric-ro/1"]
+body:
+  - type: textarea
+    id: scop
+    attributes:
+      label: "Ce face agentul"
+    validations:
+      required: true
+  - type: textarea
+    id: acces
+    attributes:
+      label: "Ce are voie să citească"
+  - type: textarea
+    id: limite
+    attributes:
+      label: "Ce NU are voie să facă fără aprobare"
+      placeholder: "Implicit: doar analiză și recomandări."
+    validations:
+      required: true
+  - type: textarea
+    id: cost
+    attributes:
+      label: "Costuri posibile"
+  - type: textarea
+    id: test
+    attributes:
+      label: "Cum se testează"
+  - type: textarea
+    id: criterii
+    attributes:
+      label: "Criterii de finalizare"
+      placeholder: "- [ ] ..."
+    validations:
+      required: true
+  - type: dropdown
+    id: prioritate
+    attributes:
+      label: Prioritate
+      options: ["P0 — Critic", "P1 — Ridicat", "P2 — Mediu", "P3 — Redus"]
+    validations:
+      required: true
